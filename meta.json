@@ -1,0 +1,12 @@
+{
+    "dataset": "TinyStories",
+    "tokenizer": "ByteLevelBPETokenizer",
+    "vocab_size": 4257,
+    "dtype": "uint16",
+    "special_tokens": {
+        "<|endoftext|>": 4256
+    },
+    "train_tokens": 1846,
+    "val_tokens": 1777,
+    "tokenizer_path": "tokenizer.json"
+}
